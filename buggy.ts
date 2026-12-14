@@ -1,2 +1,5 @@
-const x = undefined; 
-console.log(x.length);
+function calculateAverage(numbers: number[]) {
+    return numbers.reduce((a, b) => a + b) / numbers.length;
+}
+
+console.log(calculateAverage([]));
